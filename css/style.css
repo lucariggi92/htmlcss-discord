@@ -12,8 +12,7 @@ ul {
 
 a {
     text-decoration: none;
-    font-weight: 200;
-    color: white;
+       color: white;
 }
 
 /* CONTAINER */
@@ -28,23 +27,21 @@ a {
 header {
     display: flex;
     height: 80px;
-    background-color: rgb(22, 47, 187);
+    background-image:url(../img/jumbo.png);
 
 }
 
-.link-white {
-    color: white;
-}
 
 .link-black {
     color:black;
 }
 
 .list {
+     display: flex;
     width: 40%;
     gap: 20px;
     text-align: center;
-
+    gap: 20px;
 }
 
 .logo {
@@ -66,6 +63,7 @@ header {
 
 }
 
+/* ////FLEX/////////////////// */
 .flex {
     display: flex;
     flex-direction: row;
@@ -73,11 +71,34 @@ header {
     align-items: center;
 }
 
-.main {
-    width: 100%;
+.flex-column{
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+    align-items: center;
+}
+
+/* HERO SECTION/////////////// */
+.hero{
+    display: flex;
+    background-image:url(../img/jumbo.png);
+    background-size: 100%;
+    height: 500px;
     justify-content: center;
     align-items: center;
-    display: flex;
+    text-align: center;
+
+}
+.hero-text{
+    padding: 20%;
+
+
+}
+
+.main {
+
+     
+  
     flex-direction: column;
 }
 
@@ -87,9 +108,30 @@ header {
     padding-top: 20px;
 }
 
+.text-white {
+    color: white;
+}
+
+.text-black{
+    color: black;
+}
+
+.text-title{
+    font-size: 50px;
+}
+.text-par{
+    display: inline-block;
+    font-size: 20px;
+    padding-top: 5%;;
+
+  
+    
+    
+}
+
 .cont-main-1 {
     height: 600px;
-    width: 100%;
+ 
     background-color: rgb(10, 10, 126);
     border-bottom: 1px solid rgb(93, 160, 227);
 
@@ -106,12 +148,6 @@ header {
 }
 
 
-.square-violet {
-    height: 80%;
-    width: 60%;
-    background-color: violet;
-    border: 1px dashed black;
-}
 
 .square-pink {
     height: 80%;
