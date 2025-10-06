@@ -1,142 +1,193 @@
 /* RESET///////////////////////// */
-*{
-box-sizing:border-box;
-padding:0;
-margin:0;
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
 }
 
-/* CONTAINER////////////////////////////////// */
+ul {
+    list-style: none;
+}
 
-.cont-main-1{
-  height:600px;
+a {
+    text-decoration: none;
+    font-weight: 200;
+    color: white;
+}
+
+/* CONTAINER */
+.container {
+    width: 70%;
+    max-width: 1000px;
+    margin: 0 auto;
+   }
+
+/* Header////////////// */
+header {
+    display: flex;
+    height: 80px;
+    background-color: rgb(22, 47, 187);
+
+}
+
+.link-white {
+    color: white;
+}
+
+.link-black {
+    color:black;
+}
+
+.list {
+    width: 40%;
+    gap: 20px;
+    text-align: center;
+
+}
+
+.logo {
+    width: 15%;
+}
+
+.login {
+
+    width: 15%;
+    text-align: right;
+    padding-left: 10px;
+}
+
+.button-login {
+    display: inline-block;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 30%;
+
+}
+
+.flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/* uTILITIES */
+.py-20 {
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.cont-main-1 {
+    height: 600px;
     width: 100%;
     background-color: rgb(10, 10, 126);
     border-bottom: 1px solid rgb(93, 160, 227);
 
 }
-.cont-main-2{
- height:700px;
-    width: 100%;
-   }
-.cont-main-3{
-height:1000px;
+
+.cont-main-2 {
+    height: 700px;
     width: 100%;
 }
-.cont-main-4{
 
+.cont-main-3 {
+    height: 1000px;
+    width: 100%;
 }
 
-.square-violet{
-    height:80%;
-    width:60%;
+
+.square-violet {
+    height: 80%;
+    width: 60%;
     background-color: violet;
-    border:1px dashed black;
+    border: 1px dashed black;
 }
 
-.square-pink{
-     height:80%;
+.square-pink {
+    height: 80%;
     background-color: pink;
-    border:1px dashed black;
+    border: 1px dashed black;
 }
-.square-blu{
-     height:80%;
+
+.square-blu {
+    height: 80%;
     background-color: blue;
-    border:1px dashed black;
-}
-.square-green{
-   width:70%;
-   height:80%;
-   background-color: green;
-   border:1px dashed black;
+    border: 1px dashed black;
 }
 
-.square-big{
-height:80%;
-    width:45%;
+.square-green {
+    width: 70%;
+    height: 80%;
+    background-color: green;
+    border: 1px dashed black;
 }
 
-.square-small{
-height:80%;
-    width:25%;
+.square-big {
+    height: 80%;
+    width: 45%;
 }
 
-.bg-white{
+.square-small {
+    height: 80%;
+    width: 25%;
+}
+
+.bg-white {
     background-color: white;
 }
-.bg-gray{
+
+.bg-gray {
     background-color: lightgray;
 }
 
-/* FLEX//////////// */
-.flex-row{
-display:flex;
-justify-content:center;
-align-items: center;
-}
-.main{
-    justify-content: center;
-    align-items: center;
-    display:flex;
-    flex-direction: column; 
-}
 
-/* Header////////////// */
-header{
-    background-color:rgb(206, 251, 254);
-    height: 100px;
- }
 
-.items-header{
-    background-color: rgb(238, 186, 17);
-    height:50%;
-    border:1px dashed black;
-}
 
-.center-header-items{
-    width:40%;
-    text-align: center;
-    line-height:50px;
-}
-.lateral-header-items{
-    width:15%;
-    text-align: center;
-    line-height:50px;
-}
+
+
 
 /* FOOTER////////////////// */
 footer {
-    
- height: 900px;
- width:100%;
+    height: 900px;
+    width: 100%;
     background-color: black;
-  }
+}
 
-  .footer-start{
+.footer-start {
     height: 90%;
- width:100%;
-border-bottom: 1px solid gray;
+    width: 100%;
+    border-bottom: 1px solid gray;
 }
 
-.square-coral{
-background-color: lightcoral;
-height:90%;
-width: calc(70%/3);
-  }
-
-.square-light-green{
-  background-color: lightgreen;
-height:90% ;
-width: calc(70%/6); 
-border: 1px dashed white;
+.square-coral {
+    background-color: lightcoral;
+    height: 90%;
+    width: calc(70%/3);
 }
 
-.footer-end{
-    width:100%;
+.square-light-green {
+    background-color: lightgreen;
+    height: 90%;
+    width: calc(70%/6);
+    border: 1px dashed white;
+}
+
+.footer-end {
+    width: 100%;
     height: 10%;
-border-bottom: 1px solid gray;
+    border-bottom: 1px solid gray;
 }
 
-.end-square{
+.end-square {
     display: flex;
     justify-content: space-between;
     height: 80%;
@@ -145,9 +196,9 @@ border-bottom: 1px solid gray;
 
 }
 
-.sub-end-square{
-    height:calc(100%/3);
-   width:100px;
+.sub-end-square {
+    height: calc(100%/3);
+    width: 100px;
     background-color: coral;
     border: 1px dashed black;
 }
